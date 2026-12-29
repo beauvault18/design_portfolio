@@ -86,15 +86,13 @@ h1 svg{position:absolute;width:102%;height:.16em;left:-.03em;bottom:-.061em;tran
 .book .eyebrow{margin-bottom:1rem}
 .book .actions,.story .actions{margin-top:1.9rem;gap:1.9rem}
 .fine{font-size:.9rem;color:#646158;margin-top:1rem;line-height:1.52}
-.coaching{background:#171716;color:var(--pale);padding-block:var(--section)}
+.coaching{background:#171716;color:var(--pale);padding-bottom:var(--section)}
 .coach-intro,.coach-layout,.story-layout,.questions{display:grid;grid-template-columns:1.14fr 1fr;gap:7.5%;align-items:start}
 .coach-intro{align-items:center;margin-bottom:3.3rem}
 .coach-intro p:not(.eyebrow),.training>p,.offer li{color:#d0cfc9}
 .coach-intro .return-goal,.audience p{font-size:clamp(1rem,1.28vw,1.18rem);line-height:1.55;text-wrap:pretty}
 .coach-intro .return-goal{margin-top:1.1rem;max-width:29em}
-.audience h3{color:var(--gold);margin-bottom:.7rem}
-.audience p+p{margin-top:.72rem}
-.audience strong{color:var(--pale)}
+
 .movement{position:relative;background:#0d1114;aspect-ratio:4/3;scroll-margin-top:1rem;overflow:hidden;border-radius:5px}
 .movement video{cursor:pointer;width:100%;height:100%;object-fit:contain}
 .play{position:absolute;top:33%;left:30%;box-shadow:0 2px 14px #0005;transform:translate(-50%,-50%);background:var(--gold);border-radius:50%;color:var(--night);display:grid;place-items:center;width:4.1rem;aspect-ratio:1;transition:background .2s}
@@ -113,8 +111,6 @@ h1 svg{position:absolute;width:102%;height:.16em;left:-.03em;bottom:-.061em;tran
 .price{gap:.75rem;line-height:1.15;margin:1.55rem 0 .25rem;align-items:baseline}
 .price strong{font-size:3.75rem;line-height:1}
 .terms{font-size:1rem;margin-bottom:1.6rem}
-.offer .button{width:100%}
-.offer .fine{color:#b5b3ab;max-width:36em}
 .story,.faq{padding-block:var(--section);background:var(--pale)}
 .story-layout{grid-template-columns:1fr 1.12fr;align-items:center;gap:9%}
 .photos{position:relative;padding:0 12% 13% 0}
@@ -233,7 +229,7 @@ article .actions{margin-top:2rem;gap:1.5rem}
  .eyebrow:before{width:1.6rem;margin-right:.18rem}
  .hero .eyebrow{margin-bottom:1.06rem;color:#ffd07c;text-shadow:0 1px 3px #121211}
  .pitch .lead{font-size:1.035rem;line-height:1.53;margin:1.37rem 0 1.52rem;max-width:31em}
- .pitch .actions{display:grid;grid-template-columns:1.09fr 1fr;gap:.7rem;max-width:29rem}
+ .pitch .actions{display:grid;grid-template-columns:1fr;gap:.12rem;max-width:29rem}
  .pitch .button{padding:.9rem .45rem;gap:.4rem;font-size:clamp(.87rem,3.7vw,1rem);letter-spacing:-.025em}
  .hero .icon{width:1.08rem;height:1.08rem}
  .spread,.coach-intro,.coach-layout,.story-layout,.questions{grid-template-columns:100%;gap:2rem}
@@ -246,7 +242,6 @@ article .actions{margin-top:2rem;gap:1.5rem}
  .book .button{font-size:.95rem}
  .coach-intro{gap:1.45rem;margin-bottom:2rem}
  .coach-intro .return-goal{margin-top:.8rem;max-width:none}
- .audience h3{margin-bottom:.4rem}
  .coach-intro h2,.story h2,.faq h2{font-size:min(12vw,4.35rem);line-height:1}
  .coach-layout{gap:2rem}
  .play{width:3.4rem}
@@ -274,7 +269,6 @@ article .actions{margin-top:2rem;gap:1.5rem}
  .brand{font-size:1.25rem}
  .brand svg{width:2.25rem}
  .eyebrow{letter-spacing:.094em}
- .offer .terms{font-size:.94rem}
  .mini{letter-spacing:.045em}
  .film-stop{font-size:.82rem}
  .coach-layout .mini{gap:.37rem}
@@ -298,7 +292,6 @@ article .actions{margin-top:2rem;gap:1.5rem}
  .eyebrow:before,.coach-intro .eyebrow:before{display:none}
  .coach-layout .mini{max-width:75%}
  .coach-layout .mini i{display:block}
- .offer .button{padding-inline:.6rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .terms span,.small.button span{white-space:nowrap}
@@ -374,11 +367,10 @@ article .actions{margin-top:2rem;gap:1.5rem}
 .offer,.training{border-top:1px solid #ffffff45;padding-top:1.62rem}
 .price{margin:.22rem 0 .5rem}
 .price strong{font-size:clamp(3.7rem,5vw,5rem);color:var(--gold)}
-.offer .terms{line-height:1.48;max-width:none;color:#e0dfda;margin:0 0 1.72rem}
-.offer .terms span::before{content:"· "}
+.plan-summary .terms span::before{content:"· "}
 @media(max-width:1000px){
- .offer .terms span{display:block}
- .offer .terms span::before{content:none}
+ .plan-summary .terms span{display:block}
+ .plan-summary .terms span::before{content:none}
 }
 .benefits{border:0;padding-bottom:1.5rem}
 .benefits li{font-size:1rem;gap:.78rem;margin-top:1rem;text-wrap:pretty}
@@ -411,7 +403,6 @@ article .actions{margin-top:2rem;gap:1.5rem}
  .scenarios{gap:.25rem 1rem}
  .week{gap:3%;grid-template-columns:1fr 1.08fr}
  .scenarios button{font-size:.95rem}
- .offer .button{padding-inline:.45rem}
  .coach-intro .eyebrow{letter-spacing:.075em}
 }
 @media(max-width:730px){
@@ -443,7 +434,6 @@ article .actions{margin-top:2rem;gap:1.5rem}
  .scenarios{gap:0 .78rem}
  .scenarios button{font-size:.9rem}
  .coaching .eyebrow{letter-spacing:.07em}
- .offer .terms{font-size:1rem}
 }
 @media(max-width:345px){
  .scenarios{gap:0 .6rem}
@@ -471,10 +461,11 @@ article .actions{margin-top:2rem;gap:1.5rem}
 .college-coach p{max-width:33em;margin-top:.55rem;font-size:clamp(1rem,1.16vw,1.11rem);line-height:1.5;color:#373633;text-wrap:pretty}
 .college-coach strong{color:var(--ink)}
 .background{margin-top:clamp(2.6rem,5.5vw,5.8rem);scroll-margin-top:1.5rem}
-.mentors{border-top:1px solid #25231e40;padding-block:clamp(2rem,3vw,3.3rem) clamp(1.25rem,2.5vw,2.5rem);scroll-margin-top:1rem}
-.mentors h3{font-size:clamp(2.5rem,3.6vw,3.75rem)}
+.mentors{scroll-margin-top:1rem}
+.mentors summary:after{color:var(--bronze)}
+.mentors h3{font-size:clamp(1.8rem,2.55vw,2.6rem)}
 .mentor-groups,.qualifications{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6%;align-items:start}
-.mentor-groups{margin-top:1.5rem}
+.mentor-groups{margin-bottom:1.5rem}
 .mentor-groups h4{margin:.1rem 0 .8rem;font-size:.88rem;letter-spacing:.11em}
 .mentor-groups h4:before{width:1.8rem}
 .mentor-groups dl,.mentor-groups dd{margin:0}
@@ -507,9 +498,9 @@ article .actions{margin-top:2rem;gap:1.5rem}
  .story-body>p:first-child{margin-top:0}
  .college-coach{grid-area:college;margin:0}
  .background{margin-top:2.2rem}
- .mentors h3{font-size:clamp(2.04rem,9vw,2.55rem)}
+ .mentors h3{font-size:clamp(1.5rem,6.7vw,1.9rem)}
  .mentor-groups,.qualifications{grid-template-columns:minmax(0,1fr)}
- .mentor-groups{row-gap:1.25rem;margin-top:1.2rem}
+ .mentor-groups{row-gap:1.25rem}
  .mentor-groups dl>div{padding:.76rem 0}
  .qualifications h3{font-size:clamp(1.5rem,6.7vw,1.9rem)}
  .qualifications details+details{border-top:0}
@@ -550,7 +541,6 @@ html:has(#sample[open]){overflow:hidden}
  .coaching .coach-layout{grid-template-columns:minmax(0,1fr);gap:2.6rem}
  .training .movement,.film-guide{margin-inline:auto}
  .benefits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.6rem}
- .offer .button,.offer .fine{max-width:34rem}
  .pitch .actions .button{padding-inline:.85rem}
 }
 @media(max-width:45.625em){
@@ -593,7 +583,6 @@ html:has(#sample[open]){overflow:hidden}
 }
 @media(max-width:21.875em){
  .hero .eyebrow{letter-spacing:0}
- .pitch .actions{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
  .pitch .button{font-size:.875rem}
 }
 @media(max-width:19em){
@@ -604,7 +593,7 @@ html:has(#sample[open]){overflow:hidden}
 .film-guide a.handstand-replay:is(:hover,:focus-visible){color:var(--pale)}
 
 /* An athlete's perspective */
-.athlete-story{position:relative;border-block:1px solid #fff3;margin-top:clamp(2.8rem,5vw,4.5rem);padding-block:clamp(2rem,3.8vw,3.5rem);scroll-margin-top:1rem}
+.athlete-story{position:relative;padding-block:clamp(2.4rem,5vw,4.5rem) 0;scroll-margin-top:1rem}
 .athlete-story blockquote{margin:0;display:grid;grid-template-columns: .85fr 1.15fr;gap:7%;align-items:start}
 .athlete-lead{font:italic 400 clamp(1.78rem,2.67vw,2.7rem)/1.26 Reading,Georgia,serif;color:var(--gold);text-wrap:balance;letter-spacing:-.03em}
 .athlete-words{font-size:clamp(1rem,1.15vw,1.1rem);color:#e4e2dc;line-height:1.57;text-wrap:pretty}
@@ -619,8 +608,7 @@ html:has(#sample[open]){overflow:hidden}
  .athlete-story figcaption{margin:1.25rem 0 0}
  .athlete-story figcaption span{max-width:37em}
 }
-.offer .terms{margin-bottom:.75rem}
-.offer .pause-terms{color:#d3d1cb;font-size:1rem;line-height:1.5;margin-bottom:1.65rem;text-wrap:pretty}
+.offer .pause-terms{color:#d3d1cb;font-size:1rem;line-height:1.5;margin-bottom:0;text-wrap:pretty}
 
 .book-tools,.policy-links{display:flex;flex-wrap:wrap;gap:0 1.55rem;align-items:center}
 .book-tools{margin:.48rem 0 1rem}
@@ -638,3 +626,67 @@ html:has(#sample[open]){overflow:hidden}
 .coaching-policy h1{font-size:clamp(3.2rem,7.6vw,5.7rem);line-height:1}
 .coaching-policy h2{font-size:clamp(2.1rem,4vw,2.7rem);margin-top:1.8rem}
 .coaching-policy p{margin:1rem 0}
+
+/* Keep booking and plan details within reach on the first screen. */
+.pitch .actions{column-gap:1.6rem}
+.pitch .text-link,.plan-summary .text-link{gap:.5rem}
+.pitch .text-link span,.plan-summary .text-link span{font-size:1.1rem}
+.overview{background:var(--pale);color:var(--ink);padding:clamp(2.5rem,5.1vw,5rem) 0 clamp(1.8rem,3.2vw,3.2rem)}
+.overview .eyebrow,.plan-summary .price strong,.plan-summary .text-link{color:var(--bronze)}
+.overview .coach-intro p:not(.eyebrow){color:#373633}
+.plan-summary{padding-left:clamp(1.75rem,4vw,4.15rem);border-left:1px solid #25231e40}
+.plan-summary .terms{font-size:1rem;margin:0 0 .9rem;line-height:1.48}
+.plan-summary p{max-width:30em;text-wrap:pretty}
+.plan-summary .text-link{margin-top:.38rem}
+.overview .audience summary{padding-block:1.15rem}
+.overview .audience p{padding:0 0 1rem;max-width:56em}
+.overview .audience strong{color:var(--ink)}
+.after-story{display:flex;gap:1.4rem;align-items:center;margin:2rem 0 clamp(2.3rem,5vw,4rem)}
+.after-story p,.call-action p{color:#d6d4cd;font-size:.95rem;line-height:1.5;max-width:26em;text-wrap:pretty}
+#included{scroll-margin-top:1.25rem}
+.offer .eyebrow{font-size:.875rem;margin-bottom:.8rem}
+.invitation{background:var(--night);color:var(--pale);padding-block:clamp(2.6rem,5vw,4.5rem)}
+.invitation .wrap{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.invitation h2{font-size:clamp(2.65rem,4.3vw,4.55rem);line-height:1}
+.invitation p{margin-top:.8rem;max-width:34em;color:#e4e2dc;text-wrap:pretty}
+.call-action{flex-shrink:0;text-align:center}
+.reader-faq{margin-top:1.6rem}
+.reader-faq summary{padding:1rem 0;font-size:1.04rem}
+.book-visual{align-self:start;margin-top:clamp(4rem,9vw,9rem)}
+@media(max-width:60em){
+ .pitch .actions{gap:.15rem 1.2rem}
+ .after-story .button{flex-shrink:0}
+ .invitation .wrap{align-items:flex-start;flex-direction:column;gap:1.45rem}
+}
+@media(max-width:45.625em){
+ .pitch .actions{gap:.16rem}
+ .pitch .actions .button{font-size:1rem;gap:.62rem}
+ .pitch .actions .text-link{width:fit-content;min-height:2.8rem;font-size:.94rem;margin:auto}
+ .pitch .actions .text-link:after{bottom:.45rem}
+ .hero-wrap{padding-bottom:1.55rem}
+ .pitch .lead{margin-block:1.16rem 1.25rem}
+ .overview .coach-intro{gap:1.4rem;margin-bottom:1rem}
+ .overview .eyebrow{margin-bottom:1rem}
+ .plan-summary{padding:1.25rem 0 0;border:0;border-top:1px solid #25231e40}
+ .plan-summary .price strong{font-size:3.2rem}
+ .plan-summary .price{margin:0 0 .5rem}
+ .plan-summary .terms span{display:inline}
+ .plan-summary .terms span:before{content:"· "}
+ .after-story{display:block;margin-top:1.6rem}
+ .after-story p,.call-action p{font-size:.91rem;margin:.75rem auto 0;text-align:center}
+ .after-story .button,.call-action,.call-action .button{width:100%}
+ .call-action .button,.after-story .button{padding-inline:.6rem}
+ .invitation h2{max-width:13em}
+ .book-visual{margin:0}
+}
+@media(max-width:26.2em){
+ .plan-summary .terms span{display:block}
+ .plan-summary .terms span:before{content:none}
+}
+
+@media(max-width:23.45rem) and (max-height:38rem){
+ .race{height:clamp(12.5rem,59vw,14rem)}
+ .race img{object-position:center 12%}
+ .hero-wrap{margin-top:-2.8rem}
+ .pitch .lead{font-size:1rem;margin-block:1rem}
+}
