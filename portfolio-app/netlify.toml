@@ -1,25 +1,26 @@
-# beauwhitman.org is the Grit Triangle site: plain static pages, no build.
+# beauwhitman.org hosts coaching, The Grit to Heal and the Grit Triangle as static pages.
 # The Angular portfolio in this folder is kept in the repo but not deployed.
 # To bring the portfolio back, restore the previous config from git history:
 #   command = "npm run build"  /  publish = "dist/portfolio-app/browser"  /  redirect /* -> /index.html 200
 [build]
-  command = "echo 'Static site: nothing to build'"
+  # Rejoin the original video without transcoding. Store its parts outside the publish folder.
+  command = "cat site-media/push-up-foundation.part1 site-media/push-up-foundation.part2 > public/triangle/bw/media/push-up-foundation.mp4"
   publish = "public/triangle"
 
 # Links shared while the site lived under /triangle keep working.
 [[redirects]]
   from = "/triangle"
-  to = "/"
+  to = "/grit-triangle"
   status = 301
 
 [[redirects]]
   from = "/triangle/"
-  to = "/"
+  to = "/grit-triangle"
   status = 301
 
 [[redirects]]
   from = "/triangle/index.html"
-  to = "/"
+  to = "/grit-triangle"
   status = 301
 
 [[redirects]]

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121211">
+  <title>Book a free coaching call | Beau Whitman</title>
+  <link rel="icon" href="/bw/mark.svg">
+  <link rel="preload" href="/bw/type/BebasNeue_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/bw/style.css">
+  <link rel="stylesheet" href="/bw/call.css">
+  <script defer src="/bw/call.js"></script>
+</head>
+<body class="booking">
+  <header class="call-head">
+    <div class="bar-in">
+      <a class="brand" href="/" aria-label="Beau Whitman home"><svg aria-hidden="true" viewBox="0 0 68 40"><path fill="currentColor" fill-rule="evenodd" d="M10 0h16q10 0 7 11l-.6 2q-1 4-5 6 3.6 1.4 2.4 7l-1.5 5Q26 40 17 40H0zm6 8-2 8h6q3 0 4-4t-2-4zm-4 15-2 9h6q3 0 4-5t-2-4zM36 0h8l-4 23 9-23h7l-3 23 7-23h8L53 40h-9l3-19-8 19h-9z"/></svg>Beau Whitman</a>
+      <a class="return" href="/#coaching">Back to coaching</a>
+    </div>
+  </header>
+  <main class="call-layout">
+    <aside class="call-about">
+      <img src="/bw/media/portrait.webp" width="720" height="720" alt="Beau Whitman">
+      <div>
+        <p class="eyebrow">1:1 online coaching</p>
+        <h1>Free 15-minute <span>phone call</span></h1>
+        <p class="call-lede">Tell me what you want to get back to. We’ll talk about where you’re starting and what your first week could look like.</p>
+        <p class="small-print">No payment or commitment.</p>
+      </div>
+    </aside>
+    <div class="call-body">
+      <div class="progress" aria-label="Booking steps">
+        <span aria-current="step">Training</span><span>Contact</span><span>Pick a time</span>
+      </div>
+      <noscript>Please enable JavaScript to use the form, or <a href="https://www.instagram.com/beau.whitman/">message Beau on Instagram</a> to arrange a call.</noscript>
+      <form id="intake" name="coaching-request" method="POST" action="/pick-a-time/" data-netlify="true" netlify-honeypot="company" hidden>
+        <div data-stage="0">
+          <h2 tabindex="-1">What’s your goal?</h2>
+          <p class="hint">Short answers are fine. Keep diagnoses and medical details off this form.</p>
+          <label for="goal">What would you love to be able to do?</label>
+          <textarea id="goal" name="goal" rows="2" maxlength="320" placeholder="I want to get back to CrossFit with my friends." required></textarea>
+          <label for="training">How are you training now?</label>
+          <textarea id="training" name="training" required rows="2" maxlength="320" placeholder="I walk most days and lift once a week."></textarea>
+          <div class="selects">
+            <div><label for="days">Training days per week <small>Optional</small></label>
+              <div class="pick"><select name="days" id="days">
+                <option value="">Choose days</option>
+                <option>1 day</option><option>2 days</option><option>3 days</option><option>4 days</option><option>5+ days</option><option>Not sure yet</option>
+              </select></div>
+            </div>
+            <div><label for="limits">Limits to discuss <small>Optional</small></label>
+              <div class="pick"><select name="limits" id="limits">
+                <option value="">Choose an answer</option><option>No current limits</option><option>Yes, let’s talk first</option><option>Discuss on the call</option>
+              </select></div>
+            </div>
+          </div>
+          <div class="controls"><button type="button" class="button primary" id="next">Continue to contact details</button></div>
+          <p class="subtle">Under 18? Ask a parent or guardian to fill this out and join the call.</p>
+        </div>
+        <div data-stage="1" hidden>
+          <h2 tabindex="-1">How can I reach you?</h2>
+          <p class="hint">I’ll call this number at the time you choose. For athletes under 18, use a parent or guardian’s contact details.</p>
+          <label for="contact">Full name</label>
+          <input id="contact" name="name" autocomplete="name" maxlength="90" required>
+          <div class="contact-pair">
+            <div><label for="phone">Phone number</label><input type="tel" name="phone" id="phone" autocomplete="tel" inputmode="tel" maxlength="32" required></div>
+            <div><label for="email">Email address</label><input type="email" name="email" id="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="254" required></div>
+          </div>
+          <label class="check"><input type="checkbox" name="guardian">I’m booking as a parent or guardian.</label>
+          <label class="check"><input type="checkbox" name="consent" value="Adult agrees to save these answers and be contacted about coaching" required>I’m 18 or older and agree that Beau can save these answers and contact me about coaching.</label>
+          <div class="trap" aria-hidden="true"><label>Leave empty<input name="company" tabindex="-1" autocomplete="off"></label></div>
+          <p id="error" role="alert" hidden></p>
+          <div class="controls"><button class="back" type="button" id="edit">Back</button><button type="submit" class="button primary" id="send">Send answers &amp; continue</button></div>
+          <p class="subtle">You’ll choose a time separately on Google Calendar. <a href="/coaching-privacy/" target="_blank" rel="noopener">How I use your answers</a></p>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

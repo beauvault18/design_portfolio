@@ -1,0 +1,102 @@
+.booking{min-height:100vh;background:linear-gradient(90deg,#171716 42%,var(--pale) 42%);font-size:1rem}
+.call-head{background:var(--night);color:var(--pale);border-bottom:1px solid #ffffff26}
+.bar-in,.call-layout{width:min(90%,75rem);margin:auto}
+.bar-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.9rem}
+.return{font-size:.94rem;display:flex;align-items:center;min-height:2.75rem;color:#e5e2da}
+.return:hover{text-decoration:underline}
+.call-layout{display:grid;grid-template-columns:41% minmax(0,1fr);align-items:start;padding-block:clamp(2.2rem,4.35vw,5rem) max(3rem,env(safe-area-inset-bottom))}
+.call-about{color:var(--pale);padding-right:15%;max-width:30rem}
+.call-about img{width:clamp(7.3rem,12.5vw,11rem);border-radius:50%;margin:.6rem 0 2.1rem;object-fit:cover}
+.call-about h1{font-size:clamp(3.65rem,5.6vw,5.25rem);line-height:.98;letter-spacing:-.01em}
+.call-about h1 span{display:block}
+.call-about .eyebrow{color:var(--gold);font-size:.84rem;margin-bottom:1rem;letter-spacing:.09em}
+.call-lede{margin-top:1.5rem;color:#e7e6de;font-size:1.12rem;line-height:1.5;max-width:21em;text-wrap:pretty}
+.small-print{font-size:.93rem;color:#cbc8bf;margin-top:1.05rem}
+.call-body{margin-left:13%;max-width:36rem;min-width:0}
+.call-body h2,.inbox h1{font-size:clamp(2.65rem,4.15vw,3.85rem);letter-spacing:-.008em;line-height:1.01}
+.call-body h2:focus{outline:0}
+.progress{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem;margin-bottom:clamp(1.65rem,3.2vw,2.6rem)}
+.progress span{border-bottom:3px solid #dcdad2;font-size:.94rem;padding-bottom:.5rem;color:#69665c}
+.progress .past{border-color:#af8135}
+.progress [aria-current]{border-color:#eaab38;color:var(--ink);font-weight:700}
+.hint{margin:.64rem 0 1.26rem;color:#56544a;line-height:1.46;text-wrap:pretty}
+.booking label{display:block;font-size:1rem;line-height:1.32;font-weight:700;margin:1.1rem 0 .45rem;letter-spacing:-.01em}
+.booking label small{display:inline-block;font:400 .875rem/1.3 DM,Arial,sans-serif;color:#635e52}
+.call-body input:not([type=checkbox]),.call-body textarea,.call-body select{
+ display:block;width:100%;min-width:0;min-height:3.1rem;padding:.76rem .9rem;
+ font:400 1rem/1.38 DM,Arial,sans-serif;border:1px solid #aba89c;border-radius:5px;
+ color:var(--ink);background:white;scroll-margin:1rem;box-shadow:0 1px 3px #2e2c2310}
+.call-body input::placeholder,.call-body textarea::placeholder{color:#76736a;opacity:1}
+.call-body :is(input,textarea,select):focus{outline:2px solid #80571a;outline-offset:2px}
+.call-body textarea{resize:vertical;field-sizing:content;min-height:4.9rem;max-height:11rem}
+.call-body .pick{position:relative}
+.call-body .pick select{appearance:none;padding-right:2rem;text-overflow:ellipsis;cursor:pointer}
+.pick:after{position:absolute;right:1.07rem;top:40%;width:.48rem;height:.48rem;border:solid #302f2d;border-width:0 2px 2px 0;transform:rotate(45deg);content:"";pointer-events:none}
+.selects,.contact-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.15rem;align-items:end}
+.controls{display:flex;align-items:center;gap:1rem;margin-top:1.6rem}
+.controls .button,#calendar{width:100%;text-align:center;min-height:3.35rem;padding-inline:.95rem;font-size:1rem}
+.back{display:inline-flex;align-items:center;justify-content:center;min-height:3.1rem;min-width:3.4rem;font-weight:700;text-decoration:underline}
+.booking button:disabled{opacity:.7;cursor:wait}
+.subtle,.booking label.check{font-size:.92rem;line-height:1.46;color:#5a574e;margin-top:.92rem;text-wrap:pretty}
+.booking label.check{font-weight:400;font-size:1rem;color:#38372f;display:flex;align-items:flex-start;gap:.72rem;min-height:2.75rem;padding:.4rem 0;margin:.8rem 0 0;cursor:pointer}
+.check input{width:1.32rem;height:1.32rem;margin:.06rem 0;accent-color:#161614;flex:none}
+.trap{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
+#error{margin:1rem 0 0;color:#96251d;font-weight:700}
+.saved{display:flex;align-items:center;gap:.4rem;font-weight:700;color:#356243;margin:2.2rem 0 .7rem}
+#pick-time .hint{margin-bottom:1.6rem}
+#restart{margin-top:1rem}
+.inbox main{width:min(90%,54rem);margin:3rem auto 5rem;overflow-wrap:anywhere}
+.inbox main>p:not(.eyebrow),.inbox .page-links{margin:1.25rem 0 2rem}
+.inbox summary{flex-wrap:wrap;gap:.6rem}
+.inbox summary small,.inbox time{font-size:1rem;color:#625c4f;display:block;font-weight:400}
+.inbox summary span{flex:1 1 15rem;min-width:0}
+.inbox dt{font-weight:700}
+.inbox dd{margin:0 0 .8rem;white-space:pre-wrap}
+.inbox main a{text-decoration:underline}
+.page-links{display:flex;gap:1.25rem;flex-wrap:wrap}
+@media(max-width:62em){
+ .call-body{margin-left:8%}
+ .selects,.contact-pair{grid-template-columns:1fr}
+ .call-about h1{font-size:clamp(3rem,6.4vw,4rem)}
+}
+@media(max-width:48em){
+ .booking{background:var(--pale)}
+ .bar-in,.call-layout{width:100%;max-width:none}
+ .bar-in{min-height:3.88rem;padding:0 5.25vw}
+ .return{font-size:.875rem}
+ .call-layout{display:block;padding-top:0}
+ .call-about{display:flex;align-items:center;background:#171716;gap:.85rem;padding:1.12rem 5.25vw 1.25rem;max-width:none}
+ .call-about img{margin:0;width:clamp(3rem,14vw,4.7rem);flex:none}
+ .call-about .eyebrow,.call-lede{display:none}
+ .call-about h1{font-size:clamp(1.68rem,7vw,2.25rem);letter-spacing:.003em}
+ .call-about h1 span{display:inline}
+ .small-print{margin-top:.24rem;font-size:.875rem;line-height:1.25}
+ .call-body{width:89.5%;margin:1.18rem auto 0}
+ .progress{margin-bottom:1.32rem}
+ .progress span{font-size:.9rem;padding-bottom:.4rem}
+ .call-body h2{font-size:clamp(2.3rem,10vw,3rem)}
+ .hint{margin:.45rem 0 .9rem;line-height:1.4}
+ .booking label{margin-top:.86rem}
+ .controls{margin-top:1.32rem;gap:.6rem}
+ .controls .button,#calendar{padding-inline:.55rem}
+}
+@media(max-width:22em){
+ .call-head .brand svg{display:none}
+ .call-head .brand{font-size:1.17rem}
+ .return{font-size:.82rem}
+ .call-about img{display:none}
+ .call-body .progress span{font-size:.84rem}
+}
+@media(min-width:62.01em){
+ .selects label small{display:block;margin-top:.2rem}
+}
+@media(max-width:48em){
+ .booking label small{margin-left:.16rem}
+ .call-body .hint{font-size:.97rem}
+ .call-body textarea{padding-block:.63rem;min-height:4.2rem}
+ .call-body input:not([type=checkbox]),.call-body select{min-height:2.92rem;padding-block:.68rem}
+ .booking .controls{margin-top:1.1rem}
+}
+@media(max-width:25em){
+ .call-about h1{font-size:clamp(1.5rem,6.85vw,1.8rem)}
+}

@@ -41,3 +41,6 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Generated from the two lossless source parts by the Netlify build.
+/public/triangle/bw/media/push-up-foundation.mp4

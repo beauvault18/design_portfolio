@@ -10,3 +10,4 @@ portfolio-app/public/assets/about/*.jpg -filter -diff -merge binary
 portfolio-app/public/assets/about/*.JPG -filter -diff -merge binary
 portfolio-app/public/triangle/media/*.jpg -filter -diff -merge binary
 portfolio-app/public/triangle/media/*.pdf -filter -diff -merge binary
+portfolio-app/public/triangle/bw/media/*.mp4 -filter -diff -merge binary
