@@ -105,7 +105,7 @@
  .watch-icon{width:2.95rem}
  .collection-title{margin-block:1.6rem .55rem}
  .return-link{font-size:0;width:2.8rem;justify-content:center}
- .return-link svg{width:1.2rem;height:1.2rem}
+ .return-link .icon{width:1.2rem;height:1.2rem}
  .entry-links{gap:.85rem}
  .entry-copy h3{font-size:1.13rem}
  .invitation .actions{display:grid;grid-template-columns:1fr 1fr}
