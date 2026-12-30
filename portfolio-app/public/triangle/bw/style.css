@@ -690,3 +690,15 @@ html:has(#sample[open]){overflow:hidden}
  .hero-wrap{margin-top:-2.8rem}
  .pitch .lead{font-size:1rem;margin-block:1rem}
 }
+
+/* Leave room for Publications between the mobile menu and wide layouts. */
+@media (min-width:60.01em) and (max-width:76em){
+  .mast{gap:1rem}
+  .mast nav{gap:1.5vw;font-size:.935rem}
+  .foot-top nav{gap:1.75vw;font-size:.935rem}
+}
+@media (min-width:60.01em) and (max-width:66em){
+  .mast .button.small{padding-inline:.8rem}
+  .mast .brand{gap:.5rem}
+}
+.foot-top nav{flex-wrap:wrap}
