@@ -8,7 +8,7 @@
 .invite-link:hover,.return-link:hover,.entry-links a:hover{text-decoration:underline}
 .invite-link .icon,.return-link .icon,.entry-links .icon{width:1em;height:1em;stroke-width:2}
 .spotlight{position:relative;display:grid;align-items:end;overflow:hidden;isolation:isolate;aspect-ratio:1.64;border-radius:5px;background:#343431;box-shadow:0 0 0 1px #ffffff23}
-.spotlight img,.spotlight:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:50% 14%;filter:grayscale(1);transition:transform .4s}
+.spotlight img,.spotlight:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:50% 26%;filter:grayscale(1);transition:transform .4s}
 .spotlight:after{content:'';z-index:-1;background:linear-gradient(0deg,#080807ed 0%,#0a0a0990 24%,transparent 58%);filter:none}
 .spotlight:hover img{transform:scale(1.035)}
 .recording{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:5.5%}
@@ -82,10 +82,10 @@
  .find,.find input{width:100%}
  .filters{justify-content:space-between;gap:.2rem}
  .filters button{min-height:3.45rem;font-size:clamp(.85rem,3.95vw,1rem)}
- .directory li{grid-template-columns:auto max-content;gap:.4rem 1rem;padding-block:1.3rem .85rem}
- .entry-copy{grid-column:1/-1}
+ .directory li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem 1rem;padding-block:1.3rem .85rem}
+ .entry-copy{flex:0 0 100%;min-width:0;overflow-wrap:anywhere}
  .when{font-weight:400;display:flex;align-items:center;gap:0 .6rem;flex-wrap:wrap;font-size:.84rem}
- .when span:before{content:'·';margin-right:.6rem}
+ .when span{border-left:1px solid #c7c3b7;padding-left:.6rem}
  .entry-links a{font-size:.96rem;gap:.26rem}
  .offline li{padding-block:1rem}
  .offline summary .archive-name span{display:block;margin:.1rem 0 0;font-size:.9rem}
@@ -116,7 +116,7 @@
  .entry-links{gap:.75rem}
  .entry-links a{font-size:.9rem}
  .when{display:block}
- .when span:before{display:none}
+ .when span{border:none;padding-left:0}
  .filters button{padding-inline:0}
  .media-lead .lead{font-size:.97rem}
  .invitation .actions{grid-template-columns:1fr}
